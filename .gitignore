@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Logs
+*.log
+
+# Outputs
+ml/outputs/
+final_models/
+
+# Large datasets
+dataset/
+dataset_augmented/
+dataset_split/
+
+# If using Jupyter
+.ipynb_checkpoints/
